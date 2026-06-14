@@ -1,0 +1,14 @@
+Look at the image and answer the multiple-choice question.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+Choose the best answer based only on the image and question.
+
+Respond with exactly one line:
+Final answer: [A/B/C/D]
+
+self_refine_review.txt

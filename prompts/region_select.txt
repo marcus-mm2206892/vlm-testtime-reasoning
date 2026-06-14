@@ -1,0 +1,20 @@
+Look at the image and question.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+Which image region should be inspected most carefully to answer the question?
+
+Choose exactly one region from this list:
+full
+center
+top_left
+top_right
+bottom_left
+bottom_right
+
+Respond with exactly one line:
+Region: [full/center/top_left/top_right/bottom_left/bottom_right]

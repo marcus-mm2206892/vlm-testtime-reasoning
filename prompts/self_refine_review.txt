@@ -1,0 +1,15 @@
+Look at the image, the question, the answer choices, and your previous answer.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+Previous answer:
+{previous_answer}
+
+Re-check whether the previous answer is supported by the image and question.
+Only change the answer if you find a clear mistake.
+End with exactly one final answer line in this format:
+Final answer: [A/B/C/D]

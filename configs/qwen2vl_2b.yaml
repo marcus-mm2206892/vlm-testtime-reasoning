@@ -1,0 +1,5 @@
+model_name: "Qwen/Qwen2-VL-2B-Instruct"
+model_id: "qwen2vl_2b"
+device: "mps"  # auto -> CPU on Mac, CUDA on Linux/NVIDIA; mps uses eager attention on Apple GPU
+torch_dtype: "auto"  # auto -> float32 on CPU/MPS, model default on CUDA
+max_new_tokens: 512

@@ -1,0 +1,13 @@
+# Optional per-model cost estimates for Pareto / dollar-cost columns.
+# Set output_cost_per_1m_tokens to your API or cloud rate when known.
+# Input tokens are not logged yet; only output-token cost is estimated.
+
+qwen2vl_2b:
+  input_cost_per_1m_tokens: 0.0
+  output_cost_per_1m_tokens: 0.0
+  model_params_b: 2
+
+qwen2vl_7b:
+  input_cost_per_1m_tokens: 0.0
+  output_cost_per_1m_tokens: 0.0
+  model_params_b: 7

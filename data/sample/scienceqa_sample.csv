@@ -1,0 +1,522 @@
+id,image_path,question,choices,gold_answer
+scienceqa_validation_0000,images/scienceqa_validation_0000.png,Which animal's mouth is also adapted for bottom feeding?,A. discus | B. armored catfish,B
+scienceqa_validation_0001,images/scienceqa_validation_0001.png,Which of the following could Wendy's test show?,A. whether producing more insulin would help the bacteria grow faster | B. whether different types of bacteria would need different nutrients to produce insulin | C. whether she added enough nutrients to help the bacteria produce 20% more insulin,C
+scienceqa_validation_0002,images/scienceqa_validation_0002.png,Does this passage describe the weather or the climate?,A. weather | B. climate,B
+scienceqa_validation_0003,images/scienceqa_validation_0003.png,Which animal's feet are also adapted for grabbing prey?,A. sable | B. New Zealand falcon,B
+scienceqa_validation_0004,images/scienceqa_validation_0004.png,"Is the following statement about our solar system true or false?
+Jupiter's volume is more than 10,000 times as large as the volume of Mars.",A. true | B. false,B
+scienceqa_validation_0005,images/scienceqa_validation_0005.png,What is the capital of Massachusetts?,A. Plymouth | B. Albany | C. Wichita | D. Boston,D
+scienceqa_validation_0006,images/scienceqa_validation_0006.png,Is Lithops bromfieldii made up of many cells?,A. yes | B. no,A
+scienceqa_validation_0007,images/scienceqa_validation_0007.png,Which bird's beak is also adapted to tear through meat?,A. sand martin | B. Cape vulture,B
+scienceqa_validation_0008,images/scienceqa_validation_0008.png,Which of these states is farthest north?,A. Alabama | B. Idaho | C. South Carolina | D. Oklahoma,B
+scienceqa_validation_0009,images/scienceqa_validation_0009.png,Which property do these three objects have in common?,A. bouncy | B. hard | C. soft,C
+scienceqa_validation_0010,images/scienceqa_validation_0010.png,Identify the question that Tyrone and Quincy's experiment can best answer.,A. Do ping pong balls stop rolling along the ground sooner after being launched from a 30° angle or a 45° angle? | B. Do ping pong balls travel farther when launched from a 30° angle compared to a 45° angle?,B
+scienceqa_validation_0011,images/scienceqa_validation_0011.png,Which animal's mouth is also adapted for bottom feeding?,A. clown triggerfish | B. sturgeon,B
+scienceqa_validation_0012,images/scienceqa_validation_0012.png,Which property do these two objects have in common?,A. salty | B. sour,B
+scienceqa_validation_0013,images/scienceqa_validation_0013.png,"Based on the arrows, which of the following organisms is a consumer?",A. barren-ground caribou | B. bear sedge,A
+scienceqa_validation_0014,images/scienceqa_validation_0014.png,What is the expected ratio of offspring with black eyes to offspring with red eyes? Choose the most likely ratio.,A. 1:3 | B. 2:2 | C. 4:0 | D. 3:1 | E. 0:4,C
+scienceqa_validation_0015,images/scienceqa_validation_0015.png,Identify the question that Reba and Donald's experiment can best answer.,A. Does Reba's snowboard slide down a hill in less time when it has a layer of wax or when it does not have a layer of wax? | B. Does Reba's snowboard slide down a hill in less time when it has a thin layer of wax or a thick layer of wax?,A
+scienceqa_validation_0016,images/scienceqa_validation_0016.png,Which term matches the picture?,A. appendicular skeleton | B. axial skeleton,B
+scienceqa_validation_0017,images/scienceqa_validation_0017.png,Does this passage describe the weather or the climate?,A. climate | B. weather,B
+scienceqa_validation_0018,images/scienceqa_validation_0018.png,Does this passage describe the weather or the climate?,A. climate | B. weather,B
+scienceqa_validation_0019,images/scienceqa_validation_0019.png,"Is the following statement about our solar system true or false?
+The volume of Mars is more than three times as large as Mercury's.",A. false | B. true,A
+scienceqa_validation_0020,images/scienceqa_validation_0020.png,Select the bird below.,A. gray tree frog | B. pelican,B
+scienceqa_validation_0021,images/scienceqa_validation_0021.png,"Which bird's beak is also adapted to crack large, hard nuts?",A. blue rock pigeon | B. Alexandrine parakeet,B
+scienceqa_validation_0022,images/scienceqa_validation_0022.png,"Complete the sentence.
+ is what happens when pollen lands on a female cone.",A. Fertilization | B. Pollination | C. Photosynthesis,B
+scienceqa_validation_0023,images/scienceqa_validation_0023.png,Which property do these three objects have in common?,A. stretchy | B. transparent | C. rough,A
+scienceqa_validation_0024,images/scienceqa_validation_0024.png,Which term matches the picture?,A. chemical change | B. physical change,B
+scienceqa_validation_0025,images/scienceqa_validation_0025.png,Is Chelonoidis nigra made up of many cells?,A. no | B. yes,B
+scienceqa_validation_0026,images/scienceqa_validation_0026.png,Which of these continents does the equator intersect?,A. North America | B. Australia | C. Africa,C
+scienceqa_validation_0027,images/scienceqa_validation_0027.png,What is the name of the colony shown?,A. New Hampshire | B. Iowa | C. Massachusetts | D. Vermont,A
+scienceqa_validation_0028,images/scienceqa_validation_0028.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample A | B. neither; the samples have the same temperature | C. sample B,A
+scienceqa_validation_0029,images/scienceqa_validation_0029.png,Does this passage describe the weather or the climate?,A. weather | B. climate,B
+scienceqa_validation_0030,images/scienceqa_validation_0030.png,Identify the question that Rob's experiment can best answer.,A. Do steel nails rust in fewer days when submerged in a large volume of liquid compared to a small volume? | B. Do steel nails take fewer days to rust in water compared to vinegar?,B
+scienceqa_validation_0031,images/scienceqa_validation_0031.png,"Based on the bubble map, what does the quotation ""Vanity, not love, has been my folly"" show?",A. Darcy is stubborn. | B. Elizabeth is judgmental.,B
+scienceqa_validation_0032,images/scienceqa_validation_0032.png,Which of these oceans does the prime meridian intersect?,A. the Indian Ocean | B. the Arctic Ocean | C. the Pacific Ocean,B
+scienceqa_validation_0033,images/scienceqa_validation_0033.png,What can Rebecca and Damon trade to each get what they want?,A. Damon can trade his almonds for Rebecca's tomatoes. | B. Rebecca can trade her tomatoes for Damon's broccoli. | C. Rebecca can trade her tomatoes for Damon's carrots. | D. Damon can trade his broccoli for Rebecca's oranges.,B
+scienceqa_validation_0034,images/scienceqa_validation_0034.png,What is the capital of North Carolina?,A. Raleigh | B. Charlotte | C. Cincinnati | D. Nampa,A
+scienceqa_validation_0035,images/scienceqa_validation_0035.png,Which animal's body is better adapted for protection against a predator with sharp teeth?,A. queen conch | B. collared dove,A
+scienceqa_validation_0036,images/scienceqa_validation_0036.png,What is the capital of Wyoming?,A. Salem | B. Anchorage | C. Laramie | D. Cheyenne,D
+scienceqa_validation_0037,images/scienceqa_validation_0037.png,What is the direction of this push?,A. toward his finger | B. away from his finger,B
+scienceqa_validation_0038,images/scienceqa_validation_0038.png,Which statement describes the Gobi Desert ecosystem?,A. It has warm summers and mild winters. | B. It has a small amount of rain or snow.,B
+scienceqa_validation_0039,images/scienceqa_validation_0039.png,What is the capital of Wisconsin?,A. Jefferson City | B. Milwaukee | C. Nashville | D. Madison,D
+scienceqa_validation_0040,images/scienceqa_validation_0040.png,Which of the following could Kenneth's test show?,A. how steady a parachute with a 1 m vent was at 200 km per hour | B. whether a parachute with a 1 m vent would swing too much at 400 km per hour | C. if the spacecraft was damaged when using a parachute with a 1 m vent going 200 km per hour,A
+scienceqa_validation_0041,images/scienceqa_validation_0041.png,What is the expected ratio of offspring with fuzzy leaves to offspring with smooth leaves? Choose the most likely ratio.,A. 0:4 | B. 1:3 | C. 4:0 | D. 3:1 | E. 2:2,E
+scienceqa_validation_0042,images/scienceqa_validation_0042.png,Which of the following could Emilio's test show?,A. if at least 20% of the park would be shaded by trees in each design | B. which design would have the least traffic noise in the concert area | C. which design would have the greatest distance between the concert area and the road,C
+scienceqa_validation_0043,images/scienceqa_validation_0043.png,Identify the question that Tim's experiment can best answer.,A. Can pennies hold more drops of water mixed with dish soap or water mixed with hand soap? | B. Can pennies hold more drops of pure water or water mixed with hand soap?,B
+scienceqa_validation_0044,images/scienceqa_validation_0044.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnetic force is stronger in Pair 1. | B. The magnetic force is stronger in Pair 2. | C. The strength of the magnetic force is the same in both pairs.,A
+scienceqa_validation_0045,images/scienceqa_validation_0045.png,Which of these states is farthest west?,A. Nebraska | B. Mississippi | C. Florida | D. West Virginia,A
+scienceqa_validation_0046,images/scienceqa_validation_0046.png,What is the capital of Colorado?,A. Nashville | B. Laramie | C. Denver | D. Boulder,C
+scienceqa_validation_0047,images/scienceqa_validation_0047.png,Which trait did Ichthyornis have? Select the trait you can observe in the drawing.,A. fur | B. a short tail,B
+scienceqa_validation_0048,images/scienceqa_validation_0048.png,Is perfume a mineral?,A. no | B. yes,A
+scienceqa_validation_0049,images/scienceqa_validation_0049.png,What is the probability that a rabbit produced by this cross will have black fur?,A. 4/4 | B. 1/4 | C. 3/4 | D. 0/4 | E. 2/4,A
+scienceqa_validation_0050,images/scienceqa_validation_0050.png,Which of these states is farthest west?,A. Indiana | B. Missouri | C. Mississippi | D. Colorado,D
+scienceqa_validation_0051,images/scienceqa_validation_0051.png,"During this time, thermal energy was transferred from () to ().",A. the surroundings . . . each aquarium | B. each aquarium . . . the surroundings,B
+scienceqa_validation_0052,images/scienceqa_validation_0052.png,Which ocean is highlighted?,A. the Atlantic Ocean | B. the Pacific Ocean | C. the Indian Ocean | D. the Southern Ocean,B
+scienceqa_validation_0053,images/scienceqa_validation_0053.png,Which better describes the Monongahela National Forest ecosystem?,"A. It has warm, dry summers. It also has many different types of trees. | B. It has warm, wet summers. It also has only a few types of trees.",B
+scienceqa_validation_0054,images/scienceqa_validation_0054.png,Select the reptile below.,A. leaf-tailed gecko | B. Banggai cardinalfish | C. red-eyed tree frog | D. clownfish,A
+scienceqa_validation_0055,images/scienceqa_validation_0055.png,Select the amphibian below.,A. red-eyed tree frog | B. robin,A
+scienceqa_validation_0056,images/scienceqa_validation_0056.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is smaller in Pair 2. | B. The magnitude of the magnetic force is smaller in Pair 1. | C. The magnitude of the magnetic force is the same in both pairs.,B
+scienceqa_validation_0057,images/scienceqa_validation_0057.png,Which continent is highlighted?,A. Australia | B. South America | C. Antarctica | D. North America,D
+scienceqa_validation_0058,images/scienceqa_validation_0058.png,What is the capital of Idaho?,A. Salt Lake City | B. Topeka | C. Boise | D. Denver,C
+scienceqa_validation_0059,images/scienceqa_validation_0059.png,Is gneiss a mineral or a rock?,A. mineral | B. rock,B
+scienceqa_validation_0060,images/scienceqa_validation_0060.png,"Is the following statement about our solar system true or false?
+75% of the planets are made mainly of rock.",A. true | B. false,B
+scienceqa_validation_0061,images/scienceqa_validation_0061.png,Which better describes the Kibale National Forest ecosystem?,A. It has year-round rain. It also has many different types of organisms. | B. It has cold winters. It also has soil that is rich in nutrients.,A
+scienceqa_validation_0062,images/scienceqa_validation_0062.png,Select the amphibian below.,A. golden frog | B. bison,A
+scienceqa_validation_0063,images/scienceqa_validation_0063.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnetic force is weaker in Pair 2. | B. The strength of the magnetic force is the same in both pairs. | C. The magnetic force is weaker in Pair 1.,C
+scienceqa_validation_0064,images/scienceqa_validation_0064.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The strength of the magnetic force is the same in both pairs. | B. The magnetic force is weaker in Pair 1. | C. The magnetic force is weaker in Pair 2.,A
+scienceqa_validation_0065,images/scienceqa_validation_0065.png,What is the capital of Alaska?,A. Tallahassee | B. Fairbanks | C. Anchorage | D. Juneau,D
+scienceqa_validation_0066,images/scienceqa_validation_0066.png,What is the capital of Arizona?,A. Juneau | B. Phoenix | C. Reno | D. Tucson,B
+scienceqa_validation_0067,images/scienceqa_validation_0067.png,What is the capital of Colorado?,A. Boulder | B. Denver | C. Cheyenne | D. Boise,B
+scienceqa_validation_0068,images/scienceqa_validation_0068.png,Which property do these three objects have in common?,A. bouncy | B. fuzzy | C. sweet,C
+scienceqa_validation_0069,images/scienceqa_validation_0069.png,Is malachite a mineral?,A. yes | B. no,A
+scienceqa_validation_0070,images/scienceqa_validation_0070.png,"Is the following statement about our solar system true or false?
+75% of the planets are made mainly of rock.",A. false | B. true,A
+scienceqa_validation_0071,images/scienceqa_validation_0071.png,Which property do these three objects have in common?,A. opaque | B. stretchy | C. fragile,A
+scienceqa_validation_0072,images/scienceqa_validation_0072.png,Does this passage describe the weather or the climate?,A. climate | B. weather,A
+scienceqa_validation_0073,images/scienceqa_validation_0073.png,Which solution has a higher concentration of yellow particles?,A. Solution A | B. Solution B | C. neither; their concentrations are the same,B
+scienceqa_validation_0074,images/scienceqa_validation_0074.png,Which of these states is farthest west?,A. Georgia | B. Mississippi | C. Maine | D. Vermont,B
+scienceqa_validation_0075,images/scienceqa_validation_0075.png,Which solution has a higher concentration of yellow particles?,A. neither; their concentrations are the same | B. Solution B | C. Solution A,C
+scienceqa_validation_0076,images/scienceqa_validation_0076.png,What is the capital of Oregon?,A. Phoenix | B. Sacramento | C. Salem | D. Frankfort,C
+scienceqa_validation_0077,images/scienceqa_validation_0077.png,What is the capital of Oregon?,A. Portland | B. Boston | C. Salem | D. Minneapolis,C
+scienceqa_validation_0078,images/scienceqa_validation_0078.png,Which of these states is farthest north?,A. Oregon | B. Kansas | C. Mississippi | D. Illinois,A
+scienceqa_validation_0079,images/scienceqa_validation_0079.png,Which better describes the Kaeng Krachan National Park ecosystem?,A. It has year-round warm temperatures. It also has many different types of organisms. | B. It has cold winters. It also has many different types of organisms.,A
+scienceqa_validation_0080,images/scienceqa_validation_0080.png,Which animal's feet are also adapted for swimming?,A. purple gallinule | B. lava gull,B
+scienceqa_validation_0081,images/scienceqa_validation_0081.png,What evidence of a wildfire does this picture show?,A. There is white ash on the ground. | B. Some of the trees have green leaves.,A
+scienceqa_validation_0082,images/scienceqa_validation_0082.png,Is granodiorite a mineral?,A. yes | B. no,B
+scienceqa_validation_0083,images/scienceqa_validation_0083.png,Select the organism in the same species as the black-headed gull.,A. Chroicocephalus ridibundus | B. Chroicocephalus serranus | C. Crocodylus moreletii,A
+scienceqa_validation_0084,images/scienceqa_validation_0084.png,Identify the question that Cooper's experiment can best answer.,A. Can pennies hold more drops of water mixed with dish soap or water mixed with hand soap? | B. Can pennies hold more drops of pure water or water mixed with hand soap?,B
+scienceqa_validation_0085,images/scienceqa_validation_0085.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. neither; the samples have the same temperature | B. sample A | C. sample B,C
+scienceqa_validation_0086,images/scienceqa_validation_0086.png,Does this passage describe the weather or the climate?,A. weather | B. climate,B
+scienceqa_validation_0087,images/scienceqa_validation_0087.png,Select the organism in the same species as the marbled salamander.,A. Taricha torosa | B. Taricha granulosa | C. Ambystoma opacum,C
+scienceqa_validation_0088,images/scienceqa_validation_0088.png,Which animal's skin is better adapted as a warning sign to ward off predators?,A. flamboyant cuttlefish | B. impala,A
+scienceqa_validation_0089,images/scienceqa_validation_0089.png,"During this time, thermal energy was transferred from () to ().",A. the surroundings . . . each pizza | B. each pizza . . . the surroundings,B
+scienceqa_validation_0090,images/scienceqa_validation_0090.png,Which property matches this object?,A. scratchy | B. flexible,B
+scienceqa_validation_0091,images/scienceqa_validation_0091.png,What is the name of the colony shown?,A. New Hampshire | B. Connecticut | C. Vermont | D. Georgia,A
+scienceqa_validation_0092,images/scienceqa_validation_0092.png,Will these magnets attract or repel each other?,A. repel | B. attract,A
+scienceqa_validation_0093,images/scienceqa_validation_0093.png,Identify the question that Jen's experiment can best answer.,A. Do radishes grown under bright light get bigger than radishes grown under dim light? | B. Do radish plants grown under bright light have more leaves than radish plants grown under dim light?,A
+scienceqa_validation_0094,images/scienceqa_validation_0094.png,What location was involved in the triangular trade?,A. China | B. Great Britain,B
+scienceqa_validation_0095,images/scienceqa_validation_0095.png,What is the name of the colony shown?,A. Florida | B. Vermont | C. New Hampshire | D. Maryland,C
+scienceqa_validation_0096,images/scienceqa_validation_0096.png,Is gypsum a mineral?,A. no | B. yes,B
+scienceqa_validation_0097,images/scienceqa_validation_0097.png,Which of the following fossils is younger? Select the more likely answer.,A. crocodile egg | B. feather,A
+scienceqa_validation_0098,images/scienceqa_validation_0098.png,What is the probability that a cow produced by this cross will be homozygous dominant for the coat pattern gene?,A. 0/4 | B. 1/4 | C. 4/4 | D. 2/4 | E. 3/4,A
+scienceqa_validation_0099,images/scienceqa_validation_0099.png,What is the capital of Wisconsin?,A. Lincoln | B. Madison | C. Helena | D. Jefferson City,B
+scienceqa_validation_0100,images/scienceqa_validation_0100.png,What is the capital of Georgia?,A. Savannah | B. Atlanta | C. Nashville | D. Carson City,B
+scienceqa_validation_0101,images/scienceqa_validation_0101.png,Select the organism in the same species as the axolotl.,A. Ambystoma mexicanum | B. Camellia sasanqua | C. Tigrisoma mexicanum,A
+scienceqa_validation_0102,images/scienceqa_validation_0102.png,Identify the question that Tamir's experiment can best answer.,A. Do more bacteria grow in liquid with cinnamon than in liquid without cinnamon? | B. Does temperature affect how much bacteria can grow in liquid?,A
+scienceqa_validation_0103,images/scienceqa_validation_0103.png,Identify the question that Maria and Desmond's experiment can best answer.,A. Does Maria's snowboard slide down a hill in less time when it has a thin layer of wax or a thick layer of wax? | B. Does Maria's snowboard slide down a hill in less time when it has a layer of wax or when it does not have a layer of wax?,B
+scienceqa_validation_0104,images/scienceqa_validation_0104.png,Which air temperature was measured within the outlined area shown?,A. 32°C | B. 10°C | C. 5°C,A
+scienceqa_validation_0105,images/scienceqa_validation_0105.png,Will these magnets attract or repel each other?,A. attract | B. repel,B
+scienceqa_validation_0106,images/scienceqa_validation_0106.png,"Is the air inside a balloon a solid, a liquid, or a gas?",A. a liquid | B. a gas | C. a solid,B
+scienceqa_validation_0107,images/scienceqa_validation_0107.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is the same in both pairs. | B. The magnitude of the magnetic force is smaller in Pair 2. | C. The magnitude of the magnetic force is smaller in Pair 1.,A
+scienceqa_validation_0108,images/scienceqa_validation_0108.png,What is the capital of Pennsylvania?,A. Harrisburg | B. Providence | C. Boston | D. Montpelier,A
+scienceqa_validation_0109,images/scienceqa_validation_0109.png,Which of these states is farthest east?,A. Florida | B. New York | C. New Hampshire | D. Iowa,C
+scienceqa_validation_0110,images/scienceqa_validation_0110.png,What evidence of erosion does this picture show?,A. The rocks in the canyon have a reddish color. | B. There is a canyon with steep walls.,B
+scienceqa_validation_0111,images/scienceqa_validation_0111.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The strength of the magnetic force is the same in both pairs. | B. The magnetic force is weaker in Pair 2. | C. The magnetic force is weaker in Pair 1.,B
+scienceqa_validation_0112,images/scienceqa_validation_0112.png,Which is this organism's common name?,A. Fromia monilis | B. necklace sea star,B
+scienceqa_validation_0113,images/scienceqa_validation_0113.png,Which month has the lowest average precipitation in London?,A. May | B. July | C. February,B
+scienceqa_validation_0114,images/scienceqa_validation_0114.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample B | B. sample A | C. neither; the samples have the same temperature,A
+scienceqa_validation_0115,images/scienceqa_validation_0115.png,Which of these states is farthest east?,A. Wyoming | B. Kansas | C. Michigan | D. Washington,C
+scienceqa_validation_0116,images/scienceqa_validation_0116.png,Select the organism in the same species as the European nightjar.,A. Lepus europaeus | B. Caprimulgus europaeus | C. Tyto alba,B
+scienceqa_validation_0117,images/scienceqa_validation_0117.png,Which animal's skin is better adapted to hurt an attacking predator?,A. porcupine | B. lesser bushbaby,A
+scienceqa_validation_0118,images/scienceqa_validation_0118.png,Which animal's neck is also adapted for reaching high branches?,A. chital | B. bison,A
+scienceqa_validation_0119,images/scienceqa_validation_0119.png,Which ocean is highlighted?,A. the Arctic Ocean | B. the Atlantic Ocean | C. the Pacific Ocean | D. the Southern Ocean,A
+scienceqa_validation_0120,images/scienceqa_validation_0120.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is smaller in Pair 1. | B. The magnitude of the magnetic force is smaller in Pair 2. | C. The magnitude of the magnetic force is the same in both pairs.,C
+scienceqa_validation_0121,images/scienceqa_validation_0121.png,What is the capital of Oregon?,A. Santa Fe | B. Salem | C. Portland | D. Denver,B
+scienceqa_validation_0122,images/scienceqa_validation_0122.png,Which property matches this object?,A. sweet | B. bouncy,A
+scienceqa_validation_0123,images/scienceqa_validation_0123.png,Which of these states is farthest west?,A. Georgia | B. Virginia | C. Rhode Island | D. Pennsylvania,A
+scienceqa_validation_0124,images/scienceqa_validation_0124.png,Which country is highlighted?,A. Haiti | B. Barbados | C. Saint Vincent and the Grenadines | D. Saint Lucia,D
+scienceqa_validation_0125,images/scienceqa_validation_0125.png,Which animal's limbs are also adapted for climbing trees?,A. red-necked wallaby | B. chimpanzee,B
+scienceqa_validation_0126,images/scienceqa_validation_0126.png,What is the capital of Montana?,A. Carson City | B. Missoula | C. New Haven | D. Helena,D
+scienceqa_validation_0127,images/scienceqa_validation_0127.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is greater in Pair 2. | B. The magnitude of the magnetic force is the same in both pairs. | C. The magnitude of the magnetic force is greater in Pair 1.,C
+scienceqa_validation_0128,images/scienceqa_validation_0128.png,Does this passage describe the weather or the climate?,A. weather | B. climate,B
+scienceqa_validation_0129,images/scienceqa_validation_0129.png,Look at the models of molecules below. Select the elementary substance.,A. carbon tetrachloride | B. chlorine | C. ethanol,B
+scienceqa_validation_0130,images/scienceqa_validation_0130.png,What is the capital of Alabama?,A. Charleston | B. Birmingham | C. Richmond | D. Montgomery,D
+scienceqa_validation_0131,images/scienceqa_validation_0131.png,Which of the following could Shawn's test show?,A. how steady a parachute with a 1 m vent was at 200 km per hour | B. if the spacecraft was damaged when using a parachute with a 1 m vent going 200 km per hour | C. whether a parachute with a 1 m vent would swing too much at 400 km per hour,A
+scienceqa_validation_0132,images/scienceqa_validation_0132.png,"Complete the statement.
+Methane is ().",A. an elementary substance | B. a compound,B
+scienceqa_validation_0133,images/scienceqa_validation_0133.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnetic force is stronger in Pair 2. | B. The magnetic force is stronger in Pair 1. | C. The strength of the magnetic force is the same in both pairs.,A
+scienceqa_validation_0134,images/scienceqa_validation_0134.png,Which continent is highlighted?,A. South America | B. Antarctica | C. North America,A
+scienceqa_validation_0135,images/scienceqa_validation_0135.png,Which bird's beak is also adapted to get nectar out of long flowers?,A. snowy owl | B. violet sabrewing,B
+scienceqa_validation_0136,images/scienceqa_validation_0136.png,What is the capital of Washington?,A. Salem | B. Olympia | C. Nampa | D. Spokane,B
+scienceqa_validation_0137,images/scienceqa_validation_0137.png,Is dolerite a mineral?,A. yes | B. no,B
+scienceqa_validation_0138,images/scienceqa_validation_0138.png,Select the organism in the same genus as the North American beaver.,A. Alouatta caraya | B. Castor canadensis | C. Hystrix cristata,B
+scienceqa_validation_0139,images/scienceqa_validation_0139.png,Select the organism in the same species as the agile wallaby.,A. Alouatta palliata | B. Macropus agilis | C. Lontra canadensis,B
+scienceqa_validation_0140,images/scienceqa_validation_0140.png,Which ocean is highlighted?,A. the Southern Ocean | B. the Arctic Ocean | C. the Indian Ocean | D. the Pacific Ocean,C
+scienceqa_validation_0141,images/scienceqa_validation_0141.png,Which colony was Middle Colonies?,A. Pennsylvania | B. Maryland | C. Rhode Island,A
+scienceqa_validation_0142,images/scienceqa_validation_0142.png,Which property matches this object?,A. flexible | B. slippery,A
+scienceqa_validation_0143,images/scienceqa_validation_0143.png,What is the capital of New Hampshire?,A. Concord | B. Augusta | C. Manchester | D. Boston,A
+scienceqa_validation_0144,images/scienceqa_validation_0144.png,"Complete the sentence.
+The bee hummingbird is the () hummingbird.",A. loudest | B. fastest | C. smallest,C
+scienceqa_validation_0145,images/scienceqa_validation_0145.png,Can Lithops bromfieldii cells make their own food?,A. no | B. yes,B
+scienceqa_validation_0146,images/scienceqa_validation_0146.png,Identify the question that Evelyn's experiment can best answer.,A. Can light bulbs stay lit longer when circuits include copper or when circuits include iron? | B. Do circuits that include iron produce dimmer light than circuits that include copper?,B
+scienceqa_validation_0147,images/scienceqa_validation_0147.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The strength of the magnetic force is the same in both pairs. | B. The magnetic force is weaker in Pair 2. | C. The magnetic force is weaker in Pair 1.,C
+scienceqa_validation_0148,images/scienceqa_validation_0148.png,Which continent is highlighted?,A. Asia | B. North America | C. Africa | D. South America,C
+scienceqa_validation_0149,images/scienceqa_validation_0149.png,Which country is highlighted?,A. the Marshall Islands | B. the Federated States of Micronesia | C. Palau | D. Fiji,C
+scienceqa_validation_0150,images/scienceqa_validation_0150.png,Which solution has a higher concentration of yellow particles?,A. Solution A | B. Solution B | C. neither; their concentrations are the same,A
+scienceqa_validation_0151,images/scienceqa_validation_0151.png,Which i in column 1?,A. the diner | B. the library | C. the theater | D. the park,D
+scienceqa_validation_0152,images/scienceqa_validation_0152.png,Which of these states is farthest east?,A. Utah | B. Montana | C. Oklahoma | D. Oregon,C
+scienceqa_validation_0153,images/scienceqa_validation_0153.png,What can Lacey and Martin trade to each get what they want?,A. Martin can trade his broccoli for Lacey's oranges. | B. Martin can trade his almonds for Lacey's tomatoes. | C. Lacey can trade her tomatoes for Martin's carrots. | D. Lacey can trade her tomatoes for Martin's broccoli.,D
+scienceqa_validation_0154,images/scienceqa_validation_0154.png,Select the organism in the same species as the green tree frog.,A. Hyla cinerea | B. Atelopus zeteki | C. Bufo viridis,A
+scienceqa_validation_0155,images/scienceqa_validation_0155.png,What is the direction of this push?,A. toward his hands | B. away from his hands,B
+scienceqa_validation_0156,images/scienceqa_validation_0156.png,Which of the following could Dakota's test show?,A. if the blade guards would break in a crash | B. how much the drone weighed with the blade guards | C. if adding the blade guards made the drone fly poorly,C
+scienceqa_validation_0157,images/scienceqa_validation_0157.png,Is Oxalis acetosella made up of one cell?,A. yes | B. no,B
+scienceqa_validation_0158,images/scienceqa_validation_0158.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is smaller in Pair 1. | B. The magnitude of the magnetic force is the same in both pairs. | C. The magnitude of the magnetic force is smaller in Pair 2.,C
+scienceqa_validation_0159,images/scienceqa_validation_0159.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. neither; the samples have the same temperature | B. sample B | C. sample A,B
+scienceqa_validation_0160,images/scienceqa_validation_0160.png,Which month has the lowest average precipitation in London?,A. November | B. May | C. July,C
+scienceqa_validation_0161,images/scienceqa_validation_0161.png,What is the capital of Nebraska?,A. Bismarck | B. Lincoln | C. Omaha | D. Topeka,B
+scienceqa_validation_0162,images/scienceqa_validation_0162.png,Identify the question that Alvin's experiment can best answer.,A. Does temperature affect how much bacteria can grow in liquid? | B. Do more bacteria grow in liquid with cinnamon than in liquid without cinnamon?,B
+scienceqa_validation_0163,images/scienceqa_validation_0163.png,Will these magnets attract or repel each other?,A. repel | B. attract,B
+scienceqa_validation_0164,images/scienceqa_validation_0164.png,What is the capital of West Virginia?,A. Topeka | B. Tallahassee | C. Charleston | D. Huntington,C
+scienceqa_validation_0165,images/scienceqa_validation_0165.png,What is the capital of Missouri?,A. Pierre | B. Kansas City | C. Jefferson City | D. Saint Louis,C
+scienceqa_validation_0166,images/scienceqa_validation_0166.png,Which solution has a higher concentration of blue particles?,A. neither; their concentrations are the same | B. Solution B | C. Solution A,C
+scienceqa_validation_0167,images/scienceqa_validation_0167.png,Which property do these three objects have in common?,A. salty | B. smooth | C. flexible,A
+scienceqa_validation_0168,images/scienceqa_validation_0168.png,What is the capital of South Carolina?,A. Charleston | B. Columbia | C. Memphis | D. Atlanta,B
+scienceqa_validation_0169,images/scienceqa_validation_0169.png,What is the capital of Massachusetts?,A. Boston | B. Providence | C. Cambridge | D. Charlotte,A
+scienceqa_validation_0170,images/scienceqa_validation_0170.png,Identify the question that Juan's experiment can best answer.,A. Do more bacteria grow in liquid with cinnamon than in liquid without cinnamon? | B. Does temperature affect how much bacteria can grow in liquid?,A
+scienceqa_validation_0171,images/scienceqa_validation_0171.png,Select the reptile below.,A. giraffe | B. coral snake,B
+scienceqa_validation_0172,images/scienceqa_validation_0172.png,What can Harper and Adriana trade to each get what they want?,A. Harper can trade her tomatoes for Adriana's broccoli. | B. Adriana can trade her broccoli for Harper's oranges. | C. Adriana can trade her almonds for Harper's tomatoes. | D. Harper can trade her tomatoes for Adriana's carrots.,A
+scienceqa_validation_0173,images/scienceqa_validation_0173.png,Which of the following fossils is older? Select the more likely answer.,A. ginkgo leaf | B. wood,B
+scienceqa_validation_0174,images/scienceqa_validation_0174.png,Which animal is also adapted to be camouflaged among green leaves?,A. green silver-line | B. fire salamander,A
+scienceqa_validation_0175,images/scienceqa_validation_0175.png,Will these magnets attract or repel each other?,A. repel | B. attract,B
+scienceqa_validation_0176,images/scienceqa_validation_0176.png,Which of these states is farthest east?,A. Wisconsin | B. Washington | C. Pennsylvania | D. Utah,C
+scienceqa_validation_0177,images/scienceqa_validation_0177.png,Which material is this coat made of?,A. concrete | B. metal,B
+scienceqa_validation_0178,images/scienceqa_validation_0178.png,Which of the following could Manuel's test show?,A. which design would have the greatest distance between the concert area and the road | B. which design would have the least traffic noise in the concert area | C. if at least 20% of the park would be shaded by trees in each design,A
+scienceqa_validation_0179,images/scienceqa_validation_0179.png,Which of the following organisms is the tertiary consumer in this food web?,A. copepod | B. rotifer | C. green algae,A
+scienceqa_validation_0180,images/scienceqa_validation_0180.png,Which type of relationship is formed when a megabat eats a fig and drops the fig tree's seeds in a new location?,A. parasitic | B. mutualistic | C. commensal,B
+scienceqa_validation_0181,images/scienceqa_validation_0181.png,Select the mammal below.,A. giraffe | B. green tree frog,A
+scienceqa_validation_0182,images/scienceqa_validation_0182.png,What is the capital of South Dakota?,A. Pierre | B. Newark | C. Charleston | D. Sioux Falls,A
+scienceqa_validation_0183,images/scienceqa_validation_0183.png,Select the organism in the same species as the pink-backed pelican.,A. Strix uralensis | B. Pelecanus rufescens | C. Ardea cinerea,B
+scienceqa_validation_0184,images/scienceqa_validation_0184.png,Which of these states is farthest north?,A. Louisiana | B. Michigan | C. Illinois | D. New Mexico,B
+scienceqa_validation_0185,images/scienceqa_validation_0185.png,Identify the question that Cameron's experiment can best answer.,A. Can pennies hold more drops of water mixed with dish soap or water mixed with hand soap? | B. Can pennies hold more drops of pure water or water mixed with hand soap?,B
+scienceqa_validation_0186,images/scienceqa_validation_0186.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is smaller in Pair 2. | B. The magnitude of the magnetic force is the same in both pairs. | C. The magnitude of the magnetic force is smaller in Pair 1.,C
+scienceqa_validation_0187,images/scienceqa_validation_0187.png,What is the expected ratio of offspring with a white body to offspring with a brown body? Choose the most likely ratio.,A. 4:0 | B. 3:1 | C. 0:4 | D. 2:2 | E. 1:3,C
+scienceqa_validation_0188,images/scienceqa_validation_0188.png,What is the capital of Montana?,A. Billings | B. Salem | C. Honolulu | D. Helena,D
+scienceqa_validation_0189,images/scienceqa_validation_0189.png,What is the capital of Maine?,A. Augusta | B. Portland | C. Savannah | D. Louisville,A
+scienceqa_validation_0190,images/scienceqa_validation_0190.png,"Is a pair of jeans a solid, a liquid, or a gas?",A. a gas | B. a liquid | C. a solid,C
+scienceqa_validation_0191,images/scienceqa_validation_0191.png,Which type of force from the uncle slides the sled along behind him?,A. push | B. pull,B
+scienceqa_validation_0192,images/scienceqa_validation_0192.png,Which i in row C?,A. the library | B. the restaurant | C. the park | D. the grocery store,B
+scienceqa_validation_0193,images/scienceqa_validation_0193.png,Will these magnets attract or repel each other?,A. repel | B. attract,A
+scienceqa_validation_0194,images/scienceqa_validation_0194.png,Which of these oceans does the prime meridian intersect?,A. the Indian Ocean | B. the Arctic Ocean | C. the Pacific Ocean,B
+scienceqa_validation_0195,images/scienceqa_validation_0195.png,Select the bird below.,A. African bullfrog | B. pelican,B
+scienceqa_validation_0196,images/scienceqa_validation_0196.png,"Is the following statement about our solar system true or false?
+The volume of Earth is more than ten times the volume of Mercury.",A. true | B. false,A
+scienceqa_validation_0197,images/scienceqa_validation_0197.png,Is a rubber duck a solid or a liquid?,A. a solid | B. a liquid,A
+scienceqa_validation_0198,images/scienceqa_validation_0198.png,What can Max and Edmond trade to each get what they want?,A. Max can trade his tomatoes for Edmond's broccoli. | B. Max can trade his tomatoes for Edmond's sandwich. | C. Edmond can trade his broccoli for Max's oranges. | D. Edmond can trade his almonds for Max's tomatoes.,A
+scienceqa_validation_0199,images/scienceqa_validation_0199.png,Which of these states is farthest west?,A. Michigan | B. Arkansas | C. Alabama | D. North Dakota,D
+scienceqa_validation_0200,images/scienceqa_validation_0200.png,Which of the following fossils is younger? Select the more likely answer.,A. wood | B. mammal tooth,B
+scienceqa_validation_0201,images/scienceqa_validation_0201.png,What is the name of the colony shown?,A. North Carolina | B. Rhode Island | C. Connecticut | D. New Hampshire,B
+scienceqa_validation_0202,images/scienceqa_validation_0202.png,Which property do these three objects have in common?,A. stretchy | B. colorful | C. bumpy,C
+scienceqa_validation_0203,images/scienceqa_validation_0203.png,Which of these states is farthest north?,A. South Carolina | B. Oklahoma | C. Minnesota | D. Delaware,C
+scienceqa_validation_0204,images/scienceqa_validation_0204.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. neither; the samples have the same temperature | B. sample A | C. sample B,B
+scienceqa_validation_0205,images/scienceqa_validation_0205.png,Will these magnets attract or repel each other?,A. repel | B. attract,A
+scienceqa_validation_0206,images/scienceqa_validation_0206.png,Which better describes the Taklamakan Desert ecosystem?,"A. It has warm, wet summers. It also has long, cold winters. | B. It has long, cold winters. It also has a small amount of rain or snow.",B
+scienceqa_validation_0207,images/scienceqa_validation_0207.png,Which of the following could Omar's test show?,A. how much athletes would sweat in the fabric | B. how long it would take the sample fabric to dry after it absorbed one drop of water | C. if the sample fabric would absorb one drop of water in less than one second,B
+scienceqa_validation_0208,images/scienceqa_validation_0208.png,What is the capital of Kansas?,A. Topeka | B. Wichita | C. Kansas City | D. Jefferson City,A
+scienceqa_validation_0209,images/scienceqa_validation_0209.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample B | B. neither; the samples have the same temperature | C. sample A,C
+scienceqa_validation_0210,images/scienceqa_validation_0210.png,Which plant can produce eggs and sperm?,A. a mature fern | B. a heart-shaped plant,B
+scienceqa_validation_0211,images/scienceqa_validation_0211.png,"Complete the statement.
+Bromomethane is ().",A. a compound | B. an elementary substance,A
+scienceqa_validation_0212,images/scienceqa_validation_0212.png,What can Latrell and Todd trade to each get what they want?,A. Latrell can trade his tomatoes for Todd's sandwich. | B. Todd can trade his almonds for Latrell's tomatoes. | C. Latrell can trade his tomatoes for Todd's broccoli. | D. Todd can trade his broccoli for Latrell's oranges.,C
+scienceqa_validation_0213,images/scienceqa_validation_0213.png,Which better describes the Peary Land ecosystem?,"A. It has mostly small plants. It also has short, cold summers. | B. It has warm summers. It also has cool winters.",A
+scienceqa_validation_0214,images/scienceqa_validation_0214.png,Which part of an apple tree can make seeds?,A. the flowers | B. the fruit,A
+scienceqa_validation_0215,images/scienceqa_validation_0215.png,Which country is highlighted?,A. Dominica | B. Haiti | C. Cuba | D. the Dominican Republic,D
+scienceqa_validation_0216,images/scienceqa_validation_0216.png,Which animal's mouth is also adapted to tear through meat?,A. marmot | B. tiger,B
+scienceqa_validation_0217,images/scienceqa_validation_0217.png,What is the capital of Virginia?,A. Charleston | B. Richmond | C. Norfolk | D. Arlington,B
+scienceqa_validation_0218,images/scienceqa_validation_0218.png,"In this food web, which organism contains matter that eventually moves to the bat star?",A. kelp | B. sea otter | C. orca,A
+scienceqa_validation_0219,images/scienceqa_validation_0219.png,Earth's organisms rely on the atmosphere for which of the following?,A. oxygen | B. sunlight,A
+scienceqa_validation_0220,images/scienceqa_validation_0220.png,What is the capital of Massachusetts?,A. Hartford | B. Boston | C. Montpelier | D. Albany,B
+scienceqa_validation_0221,images/scienceqa_validation_0221.png,Which of the following could Bryant's test show?,A. whether a parachute with a 1 m vent would swing too much at 400 km per hour | B. how steady a parachute with a 1 m vent was at 200 km per hour | C. if the spacecraft was damaged when using a parachute with a 1 m vent going 200 km per hour,B
+scienceqa_validation_0222,images/scienceqa_validation_0222.png,Which animal is also adapted to be camouflaged in a sandy desert?,A. kingsnake | B. horned viper,B
+scienceqa_validation_0223,images/scienceqa_validation_0223.png,Which country is highlighted?,A. Papua New Guinea | B. Fiji | C. New Zealand | D. Samoa,B
+scienceqa_validation_0224,images/scienceqa_validation_0224.png,Look at the models of molecules below. Select the elementary substance.,A. methane | B. tetraphosphorus | C. ethane,B
+scienceqa_validation_0225,images/scienceqa_validation_0225.png,What is the capital of California?,A. Little Rock | B. Boston | C. Milwaukee | D. Sacramento,D
+scienceqa_validation_0226,images/scienceqa_validation_0226.png,What is the capital of Alaska?,A. Honolulu | B. Phoenix | C. Juneau | D. Sacramento,C
+scienceqa_validation_0227,images/scienceqa_validation_0227.png,Which is this organism's common name?,A. Ceratophrys cornuta | B. Surinam horned frog,B
+scienceqa_validation_0228,images/scienceqa_validation_0228.png,Which of the following could Cameron's test show?,A. if the spacecraft was damaged when using a parachute with a 1 m vent going 200 km per hour | B. how steady a parachute with a 1 m vent was at 200 km per hour | C. whether a parachute with a 1 m vent would swing too much at 400 km per hour,B
+scienceqa_validation_0229,images/scienceqa_validation_0229.png,What is this horse fly's scientific name?,A. Scaptia lata | B. Scaptia beyonceae,B
+scienceqa_validation_0230,images/scienceqa_validation_0230.png,Does Rafflesia arnoldii have cells that have a nucleus?,A. no | B. yes,B
+scienceqa_validation_0231,images/scienceqa_validation_0231.png,What is the capital of Wisconsin?,A. Frankfort | B. Lincoln | C. Green Bay | D. Madison,D
+scienceqa_validation_0232,images/scienceqa_validation_0232.png,Does this passage describe the weather or the climate?,A. weather | B. climate,B
+scienceqa_validation_0233,images/scienceqa_validation_0233.png,What is the expected ratio of offspring with black wool to offspring with white wool? Choose the most likely ratio.,A. 2:2 | B. 1:3 | C. 4:0 | D. 3:1 | E. 0:4,C
+scienceqa_validation_0234,images/scienceqa_validation_0234.png,Which property do these two objects have in common?,A. bouncy | B. soft,B
+scienceqa_validation_0235,images/scienceqa_validation_0235.png,Which solution has a higher concentration of blue particles?,A. neither; their concentrations are the same | B. Solution B | C. Solution A,B
+scienceqa_validation_0236,images/scienceqa_validation_0236.png,Which term matches the picture?,A. fimbriae | B. flagella,B
+scienceqa_validation_0237,images/scienceqa_validation_0237.png,"Based on the timeline, which of the following statements is true?",A. The Aztec civilization existed from around 1300 until 1521. | B. The Aztec were the only civilization to exist in the early Americas. | C. The Aztec civilization lasted longer than the Maya civilization.,A
+scienceqa_validation_0238,images/scienceqa_validation_0238.png,What is the name of the colony shown?,A. Florida | B. Virginia | C. North Carolina | D. Georgia,D
+scienceqa_validation_0239,images/scienceqa_validation_0239.png,Which animal's limbs are also adapted for swimming?,A. California sea lion | B. flying fox,A
+scienceqa_validation_0240,images/scienceqa_validation_0240.png,What is the capital of Oregon?,A. Albany | B. Boise | C. Nashville | D. Salem,D
+scienceqa_validation_0241,images/scienceqa_validation_0241.png,Is chocolate a mineral?,A. no | B. yes,A
+scienceqa_validation_0242,images/scienceqa_validation_0242.png,Identify the question that Stacy's experiment can best answer.,A. Do radish plants grown under bright light have more leaves than radish plants grown under dim light? | B. Do radishes grown under bright light get bigger than radishes grown under dim light?,B
+scienceqa_validation_0243,images/scienceqa_validation_0243.png,Which of the following statements describes the Roman Empire during the Pax Romana?,"A. The Roman Empire only controlled land in Europe and Africa. | B. The Roman Empire controlled parts of Europe, Asia, and Africa. | C. The Roman Empire controlled all of the land around the Caspian Sea.",B
+scienceqa_validation_0244,images/scienceqa_validation_0244.png,What is the name of the colony shown?,A. Connecticut | B. Mississippi | C. Pennsylvania | D. Massachusetts,A
+scienceqa_validation_0245,images/scienceqa_validation_0245.png,What can Greg and Ben trade to each get what they want?,A. Greg can trade his tomatoes for Ben's carrots. | B. Greg can trade his tomatoes for Ben's broccoli. | C. Ben can trade his almonds for Greg's tomatoes. | D. Ben can trade his broccoli for Greg's oranges.,B
+scienceqa_validation_0246,images/scienceqa_validation_0246.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. neither; the samples have the same temperature | B. sample B | C. sample A,C
+scienceqa_validation_0247,images/scienceqa_validation_0247.png,Select the mammal below.,A. green moray eel | B. red kangaroo | C. catfish | D. robin,B
+scienceqa_validation_0248,images/scienceqa_validation_0248.png,"Complete the statement.
+Propane is ().",A. an elementary substance | B. a compound,B
+scienceqa_validation_0249,images/scienceqa_validation_0249.png,Identify the question that Eric's experiment can best answer.,A. Does temperature affect how much bacteria can grow in liquid? | B. Do more bacteria grow in liquid with cinnamon than in liquid without cinnamon?,B
+scienceqa_validation_0250,images/scienceqa_validation_0250.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is greater in Pair 1. | B. The magnitude of the magnetic force is greater in Pair 2. | C. The magnitude of the magnetic force is the same in both pairs.,B
+scienceqa_validation_0251,images/scienceqa_validation_0251.png,What is the name of the colony shown?,A. New Hampshire | B. Connecticut | C. Indiana | D. Ohio,B
+scienceqa_validation_0252,images/scienceqa_validation_0252.png,What is the name of the colony shown?,A. Mississippi | B. Maryland | C. Florida | D. Georgia,D
+scienceqa_validation_0253,images/scienceqa_validation_0253.png,Which of the following organisms is the omnivore in this food web?,A. shiner | B. black crappie | C. copepod,C
+scienceqa_validation_0254,images/scienceqa_validation_0254.png,Which property do these four objects have in common?,A. shiny | B. sweet | C. transparent,A
+scienceqa_validation_0255,images/scienceqa_validation_0255.png,What is the capital of New Mexico?,A. Denver | B. Albuquerque | C. Boston | D. Santa Fe,D
+scienceqa_validation_0256,images/scienceqa_validation_0256.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is the same in both pairs. | B. The magnitude of the magnetic force is smaller in Pair 2. | C. The magnitude of the magnetic force is smaller in Pair 1.,C
+scienceqa_validation_0257,images/scienceqa_validation_0257.png,Which country is highlighted?,A. New Zealand | B. Australia | C. Tuvalu | D. Papua New Guinea,A
+scienceqa_validation_0258,images/scienceqa_validation_0258.png,Which solution has a higher concentration of purple particles?,A. Solution B | B. Solution A | C. neither; their concentrations are the same,A
+scienceqa_validation_0259,images/scienceqa_validation_0259.png,What is the capital of Louisiana?,A. Baton Rouge | B. Nashville | C. New Orleans | D. Topeka,A
+scienceqa_validation_0260,images/scienceqa_validation_0260.png,Which of these oceans does the prime meridian intersect?,A. the Indian Ocean | B. the Atlantic Ocean | C. the Pacific Ocean,B
+scienceqa_validation_0261,images/scienceqa_validation_0261.png,What is the capital of Vermont?,A. Concord | B. Fargo | C. Burlington | D. Montpelier,D
+scienceqa_validation_0262,images/scienceqa_validation_0262.png,What can Diana and Rebecca trade to each get what they want?,A. Diana can trade her tomatoes for Rebecca's sandwich. | B. Rebecca can trade her almonds for Diana's tomatoes. | C. Rebecca can trade her broccoli for Diana's oranges. | D. Diana can trade her tomatoes for Rebecca's broccoli.,D
+scienceqa_validation_0263,images/scienceqa_validation_0263.png,What can Marshall and Nick trade to each get what they want?,A. Nick can trade his broccoli for Marshall's oranges. | B. Nick can trade his almonds for Marshall's tomatoes. | C. Marshall can trade his tomatoes for Nick's broccoli. | D. Marshall can trade his tomatoes for Nick's carrots.,C
+scienceqa_validation_0264,images/scienceqa_validation_0264.png,Which of these states is farthest south?,A. Maine | B. Kansas | C. Montana | D. Wisconsin,B
+scienceqa_validation_0265,images/scienceqa_validation_0265.png,Which solution has a higher concentration of green particles?,A. Solution A | B. neither; their concentrations are the same | C. Solution B,A
+scienceqa_validation_0266,images/scienceqa_validation_0266.png,What is the capital of New Jersey?,A. Jersey City | B. Trenton | C. Augusta | D. Albany,B
+scienceqa_validation_0267,images/scienceqa_validation_0267.png,Identify the question that Irma's experiment can best answer.,A. Does the amount of water in a glass affect whether eggs sink or float in the water? | B. Are eggs more likely to float in fresh water or salty water?,B
+scienceqa_validation_0268,images/scienceqa_validation_0268.png,Look at the models of molecules below. Select the elementary substance.,A. ozone | B. 2-chloroethanol | C. benzene,A
+scienceqa_validation_0269,images/scienceqa_validation_0269.png,Look at the picture. Which word best describes the sound this hammer makes?,A. buzzing | B. dripping | C. banging,C
+scienceqa_validation_0270,images/scienceqa_validation_0270.png,Will these magnets attract or repel each other?,A. attract | B. repel,B
+scienceqa_validation_0271,images/scienceqa_validation_0271.png,"Complete the statement.
+Lithium bromide is ().",A. an elementary substance | B. a compound,B
+scienceqa_validation_0272,images/scienceqa_validation_0272.png,What is the capital of Hawaii?,A. Juneau | B. Salt Lake City | C. Hilo | D. Honolulu,D
+scienceqa_validation_0273,images/scienceqa_validation_0273.png,What is the capital of Minnesota?,A. Saint Paul | B. Jefferson City | C. Topeka | D. Minneapolis,A
+scienceqa_validation_0274,images/scienceqa_validation_0274.png,Which solution has a higher concentration of pink particles?,A. neither; their concentrations are the same | B. Solution B | C. Solution A,B
+scienceqa_validation_0275,images/scienceqa_validation_0275.png,What is the capital of Alaska?,A. Juneau | B. Olympia | C. Denver | D. Salt Lake City,A
+scienceqa_validation_0276,images/scienceqa_validation_0276.png,Will these magnets attract or repel each other?,A. repel | B. attract,A
+scienceqa_validation_0277,images/scienceqa_validation_0277.png,What is the capital of Hawaii?,A. Olympia | B. Honolulu | C. Hilo | D. Santa Fe,B
+scienceqa_validation_0278,images/scienceqa_validation_0278.png,Which animal's mouth is also adapted for gnawing?,A. Podolsk mole rat | B. tamandua,A
+scienceqa_validation_0279,images/scienceqa_validation_0279.png,What type of rock is marble?,A. metamorphic | B. igneous,A
+scienceqa_validation_0280,images/scienceqa_validation_0280.png,What is the capital of Virginia?,A. Richmond | B. Arlington | C. Lexington | D. Jefferson City,A
+scienceqa_validation_0281,images/scienceqa_validation_0281.png,Which statement is true about the average monthly precipitation in Charlotte?,A. Precipitation does not change much from month to month. | B. January is the month with the highest average precipitation. | C. June is wetter than July.,A
+scienceqa_validation_0282,images/scienceqa_validation_0282.png,"In this food web, which organism contains matter that eventually moves to the sea cucumber?",A. bat star | B. kelp | C. kelp bass | D. black rockfish,B
+scienceqa_validation_0283,images/scienceqa_validation_0283.png,What is the capital of Minnesota?,A. Minneapolis | B. Frankfort | C. Indianapolis | D. Saint Paul,D
+scienceqa_validation_0284,images/scienceqa_validation_0284.png,"During this time, thermal energy was transferred from () to ().",A. each salmon . . . the surroundings | B. the surroundings . . . each salmon,B
+scienceqa_validation_0285,images/scienceqa_validation_0285.png,Identify the question that Sandeep's experiment can best answer.,A. Can pennies hold more drops of water mixed with dish soap or water mixed with hand soap? | B. Can pennies hold more drops of pure water or water mixed with hand soap?,B
+scienceqa_validation_0286,images/scienceqa_validation_0286.png,Select the organism in the same species as the Victoria crowned pigeon.,A. Goura victoria | B. Dendrobates leucomelas | C. Aequorea victoria,A
+scienceqa_validation_0287,images/scienceqa_validation_0287.png,Is syenite a mineral or a rock?,A. rock | B. mineral,A
+scienceqa_validation_0288,images/scienceqa_validation_0288.png,What is the name of the colony shown?,A. Georgia | B. Iowa | C. Virginia | D. Delaware,D
+scienceqa_validation_0289,images/scienceqa_validation_0289.png,"In this food web, which organism contains matter that eventually moves to the parasol fungus?",A. gray fox | B. bobcat | C. black racer | D. beaver,D
+scienceqa_validation_0290,images/scienceqa_validation_0290.png,"Is an empty glass a solid, a liquid, or a gas?",A. a gas | B. a liquid | C. a solid,C
+scienceqa_validation_0291,images/scienceqa_validation_0291.png,Is Lithops bromfieldii made up of one cell?,A. yes | B. no,B
+scienceqa_validation_0292,images/scienceqa_validation_0292.png,Which of these states is farthest north?,A. Maryland | B. Nevada | C. Vermont | D. Louisiana,C
+scienceqa_validation_0293,images/scienceqa_validation_0293.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. neither; the samples have the same temperature | B. sample B | C. sample A,C
+scienceqa_validation_0294,images/scienceqa_validation_0294.png,Will these magnets attract or repel each other?,A. repel | B. attract,A
+scienceqa_validation_0295,images/scienceqa_validation_0295.png,Which of these states is farthest west?,A. Florida | B. Louisiana | C. Kentucky | D. Vermont,B
+scienceqa_validation_0296,images/scienceqa_validation_0296.png,"Based on the text, what is one thing that spinner dolphins do?",A. They spin around in the air. | B. They hunt for food during the day. | C. They leap in the air to catch their food.,A
+scienceqa_validation_0297,images/scienceqa_validation_0297.png,"Is a watch a solid, a liquid, or a gas?",A. a solid | B. a liquid | C. a gas,A
+scienceqa_validation_0298,images/scienceqa_validation_0298.png,What is the capital of Michigan?,A. Tampa | B. Newport | C. Grand Rapids | D. Lansing,D
+scienceqa_validation_0299,images/scienceqa_validation_0299.png,Which of the following was an independent variable in this experiment?,A. the number of rusted steel squares | B. the type of liquid used,B
+scienceqa_validation_0300,images/scienceqa_validation_0300.png,What is the capital of West Virginia?,A. Saint Louis | B. Huntington | C. Billings | D. Charleston,D
+scienceqa_validation_0301,images/scienceqa_validation_0301.png,What is the name of the colony shown?,"A. Rhode Island | B. Maryland | C. Washington, D.C. | D. New York",B
+scienceqa_validation_0302,images/scienceqa_validation_0302.png,Which of the following best describes a population in the Camargue wetlands?,A. the microscopic algae and the brine shrimp | B. a flock of greater flamingos | C. the salty water and the tamarisk trees,B
+scienceqa_validation_0303,images/scienceqa_validation_0303.png,What is the probability that a cat produced by this cross will have long fur?,A. 1/4 | B. 4/4 | C. 3/4 | D. 2/4 | E. 0/4,A
+scienceqa_validation_0304,images/scienceqa_validation_0304.png,What is the capital of Washington?,A. Spokane | B. Salem | C. Seattle | D. Olympia,D
+scienceqa_validation_0305,images/scienceqa_validation_0305.png,Which of these states is farthest east?,A. Iowa | B. North Dakota | C. Washington | D. Kentucky,D
+scienceqa_validation_0306,images/scienceqa_validation_0306.png,"In this experiment, which were part of a control group?",A. the snowboards with wax removed | B. the snowboards with wax added,A
+scienceqa_validation_0307,images/scienceqa_validation_0307.png,Which material is this magnifying glass made of?,A. linen | B. plastic,B
+scienceqa_validation_0308,images/scienceqa_validation_0308.png,What is the capital of Alaska?,A. Fairbanks | B. Olympia | C. Anchorage | D. Juneau,D
+scienceqa_validation_0309,images/scienceqa_validation_0309.png,Select the organism in the same species as the marbled salamander.,A. Taricha torosa | B. Lissotriton helveticus | C. Ambystoma opacum,C
+scienceqa_validation_0310,images/scienceqa_validation_0310.png,What is the name of the colony shown?,A. Rhode Island | B. New Hampshire | C. Massachusetts | D. Connecticut,D
+scienceqa_validation_0311,images/scienceqa_validation_0311.png,What is the capital of Pennsylvania?,A. Dover | B. Sacramento | C. Concord | D. Harrisburg,D
+scienceqa_validation_0312,images/scienceqa_validation_0312.png,Which of these cities is marked on the map?,A. San Diego | B. San Francisco | C. Las Vegas | D. Salt Lake City,D
+scienceqa_validation_0313,images/scienceqa_validation_0313.png,Select the reptile below.,A. Nile crocodile | B. sea otter | C. arroyo toad | D. leafy seadragon,A
+scienceqa_validation_0314,images/scienceqa_validation_0314.png,Which animal's feet are also adapted to walk on snow and ice?,A. tokay gecko | B. Siberian tiger,B
+scienceqa_validation_0315,images/scienceqa_validation_0315.png,What is the capital of Wyoming?,A. Laramie | B. Cheyenne | C. Helena | D. Minneapolis,B
+scienceqa_validation_0316,images/scienceqa_validation_0316.png,Which property do these four objects have in common?,A. rough | B. flexible | C. opaque,C
+scienceqa_validation_0317,images/scienceqa_validation_0317.png,What is the capital of Wisconsin?,A. Madison | B. Green Bay | C. Milwaukee | D. Topeka,A
+scienceqa_validation_0318,images/scienceqa_validation_0318.png,Select the bird below.,A. kangaroo | B. flamingo,B
+scienceqa_validation_0319,images/scienceqa_validation_0319.png,Which country is highlighted?,A. the Dominican Republic | B. Dominica | C. Saint Vincent and the Grenadines | D. Barbados,B
+scienceqa_validation_0320,images/scienceqa_validation_0320.png,Which country is highlighted?,A. Kiribati | B. Samoa | C. Tonga | D. Fiji,C
+scienceqa_validation_0321,images/scienceqa_validation_0321.png,"Is the following statement about our solar system true or false?
+Jupiter's volume is more than 10,000 times as large as the volume of Mars.",A. true | B. false,B
+scienceqa_validation_0322,images/scienceqa_validation_0322.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is the same in both pairs. | B. The magnitude of the magnetic force is greater in Pair 2. | C. The magnitude of the magnetic force is greater in Pair 1.,B
+scienceqa_validation_0323,images/scienceqa_validation_0323.png,Which better describes the Pisgah National Forest ecosystem?,A. It has soil that is poor in nutrients. It also has only a few types of trees. | B. It has soil that is rich in nutrients. It also has only a few types of trees.,B
+scienceqa_validation_0324,images/scienceqa_validation_0324.png,What is the name of the colony shown?,A. Rhode Island | B. Connecticut | C. Massachusetts | D. New Hampshire,C
+scienceqa_validation_0325,images/scienceqa_validation_0325.png,What is the direction of this push?,A. away from the soccer player's foot | B. toward the soccer player's foot,A
+scienceqa_validation_0326,images/scienceqa_validation_0326.png,What can Hannah and Wendy trade to each get what they want?,A. Wendy can trade her almonds for Hannah's tomatoes. | B. Wendy can trade her broccoli for Hannah's oranges. | C. Hannah can trade her tomatoes for Wendy's carrots. | D. Hannah can trade her tomatoes for Wendy's broccoli.,D
+scienceqa_validation_0327,images/scienceqa_validation_0327.png,Which country is highlighted?,A. the Federated States of Micronesia | B. Nauru | C. the Marshall Islands | D. Kiribati,C
+scienceqa_validation_0328,images/scienceqa_validation_0328.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is the same in both pairs. | B. The magnitude of the magnetic force is smaller in Pair 2. | C. The magnitude of the magnetic force is smaller in Pair 1.,C
+scienceqa_validation_0329,images/scienceqa_validation_0329.png,What is the capital of Connecticut?,A. New Haven | B. Hartford | C. Trenton | D. Newport,B
+scienceqa_validation_0330,images/scienceqa_validation_0330.png,Select the organism in the same species as the gray heron.,A. Ardea cinerea | B. Hyla cinerea | C. Lonicera japonica,A
+scienceqa_validation_0331,images/scienceqa_validation_0331.png,Which continent is highlighted?,A. Australia | B. Asia | C. South America | D. North America,D
+scienceqa_validation_0332,images/scienceqa_validation_0332.png,What can Gabe and Maddie trade to each get what they want?,A. Gabe can trade his tomatoes for Maddie's carrots. | B. Maddie can trade her broccoli for Gabe's oranges. | C. Maddie can trade her almonds for Gabe's tomatoes. | D. Gabe can trade his tomatoes for Maddie's broccoli.,D
+scienceqa_validation_0333,images/scienceqa_validation_0333.png,Which animal's feet are also adapted for digging?,A. manatee | B. honey badger,B
+scienceqa_validation_0334,images/scienceqa_validation_0334.png,Which country is highlighted?,A. Saint Kitts and Nevis | B. Cuba | C. Antigua and Barbuda | D. Barbados,C
+scienceqa_validation_0335,images/scienceqa_validation_0335.png,Which material is this handsaw made of?,A. metal | B. glass,A
+scienceqa_validation_0336,images/scienceqa_validation_0336.png,Which of these states is farthest north?,A. Iowa | B. Georgia | C. Oklahoma | D. Mississippi,A
+scienceqa_validation_0337,images/scienceqa_validation_0337.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is the same in both pairs. | B. The magnitude of the magnetic force is greater in Pair 1. | C. The magnitude of the magnetic force is greater in Pair 2.,C
+scienceqa_validation_0338,images/scienceqa_validation_0338.png,Select the organism in the same genus as the American white pelican.,A. Pelecanus philippensis | B. Strix uralensis | C. Ardea herodias,A
+scienceqa_validation_0339,images/scienceqa_validation_0339.png,"Complete the sentence.
+The Aden Ridge formed at a () boundary.",A. convergent | B. divergent | C. transform,B
+scienceqa_validation_0340,images/scienceqa_validation_0340.png,Which property do these three objects have in common?,A. transparent | B. bouncy | C. sour,A
+scienceqa_validation_0341,images/scienceqa_validation_0341.png,What is the probability that a pea plant produced by this cross will be heterozygous for the stem height gene?,A. 4/4 | B. 1/4 | C. 0/4 | D. 2/4 | E. 3/4,D
+scienceqa_validation_0342,images/scienceqa_validation_0342.png,Which country is highlighted?,A. Papua New Guinea | B. the Federated States of Micronesia | C. the Marshall Islands | D. Palau,B
+scienceqa_validation_0343,images/scienceqa_validation_0343.png,Which of these states is farthest east?,A. Utah | B. Arkansas | C. Georgia | D. Pennsylvania,D
+scienceqa_validation_0344,images/scienceqa_validation_0344.png,Which statement is true about the average monthly precipitation in Nairobi?,A. More precipitation falls in April than in August. | B. Nairobi gets about the same amount of precipitation each month. | C. More precipitation falls in September than in November.,A
+scienceqa_validation_0345,images/scienceqa_validation_0345.png,"Why might covering its eggs with its body increase the reproductive success of a snail leech? Complete the claim below that answers this question and is best supported by the passage.
+Covering its eggs with its body increases the chances that ().",A. the leech's eggs will hatch | B. the leech will not eat for up to a week | C. the leech will fight a water snail,A
+scienceqa_validation_0346,images/scienceqa_validation_0346.png,What is the capital of New Mexico?,A. Honolulu | B. Sacramento | C. Santa Fe | D. Juneau,C
+scienceqa_validation_0347,images/scienceqa_validation_0347.png,What is the direction of this pull?,A. away from the center of Earth | B. toward the center of Earth,B
+scienceqa_validation_0348,images/scienceqa_validation_0348.png,Which country is highlighted?,A. Tonga | B. Tuvalu | C. the Marshall Islands | D. Fiji,B
+scienceqa_validation_0349,images/scienceqa_validation_0349.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is the same in both pairs. | B. The magnitude of the magnetic force is greater in Pair 2. | C. The magnitude of the magnetic force is greater in Pair 1.,B
+scienceqa_validation_0350,images/scienceqa_validation_0350.png,Is Sequoia sempervirens made up of one cell?,A. no | B. yes,A
+scienceqa_validation_0351,images/scienceqa_validation_0351.png,What is this trapdoor spider's scientific name?,A. Aptostichus serrano | B. Aptostichus barackobamai,B
+scienceqa_validation_0352,images/scienceqa_validation_0352.png,"Is the wind turning a pinwheel a solid, a liquid, or a gas?",A. a solid | B. a gas | C. a liquid,B
+scienceqa_validation_0353,images/scienceqa_validation_0353.png,Select the organism in the same genus as the black-footed cat.,A. Felis nigripes | B. Erinaceus europaeus | C. Phoebastria nigripes,A
+scienceqa_validation_0354,images/scienceqa_validation_0354.png,Select the organism in the same species as the mountain zebra.,A. Equus zebra | B. Macropus giganteus | C. Macropus rufus,A
+scienceqa_validation_0355,images/scienceqa_validation_0355.png,Is chalcopyrite a mineral or a rock?,A. rock | B. mineral,B
+scienceqa_validation_0356,images/scienceqa_validation_0356.png,"Is coffee a solid, a liquid, or a gas?",A. a gas | B. a liquid | C. a solid,B
+scienceqa_validation_0357,images/scienceqa_validation_0357.png,Is silk a mineral?,A. yes | B. no,B
+scienceqa_validation_0358,images/scienceqa_validation_0358.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnetic force is stronger in Pair 2. | B. The magnetic force is stronger in Pair 1. | C. The strength of the magnetic force is the same in both pairs.,B
+scienceqa_validation_0359,images/scienceqa_validation_0359.png,Which type of force from the woman's hand moves the book off of the shelf?,A. push | B. pull,B
+scienceqa_validation_0360,images/scienceqa_validation_0360.png,Which country is highlighted?,A. Grenada | B. Saint Vincent and the Grenadines | C. Barbados | D. Antigua and Barbuda,B
+scienceqa_validation_0361,images/scienceqa_validation_0361.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The strength of the magnetic force is the same in both pairs. | B. The magnetic force is stronger in Pair 1. | C. The magnetic force is stronger in Pair 2.,A
+scienceqa_validation_0362,images/scienceqa_validation_0362.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample B | B. neither; the samples have the same temperature | C. sample A,A
+scienceqa_validation_0363,images/scienceqa_validation_0363.png,Which country is highlighted?,A. the Marshall Islands | B. Nauru | C. the Federated States of Micronesia | D. Solomon Islands,A
+scienceqa_validation_0364,images/scienceqa_validation_0364.png,Which material is this trombone made of?,A. metal | B. ceramic,A
+scienceqa_validation_0365,images/scienceqa_validation_0365.png,What is the capital of Illinois?,A. Springfield | B. Salt Lake City | C. Chicago | D. Saint Paul,A
+scienceqa_validation_0366,images/scienceqa_validation_0366.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample A | B. neither; the samples have the same temperature | C. sample B,C
+scienceqa_validation_0367,images/scienceqa_validation_0367.png,"According to the map, which of the following statements is true about North America in the early colonial era?",A. The Dutch controlled the most territory in eastern North America. | B. Several European countries claimed land in North America.,B
+scienceqa_validation_0368,images/scienceqa_validation_0368.png,Which country is highlighted?,A. Papua New Guinea | B. Kiribati | C. Tuvalu | D. Tonga,C
+scienceqa_validation_0369,images/scienceqa_validation_0369.png,Which material is this necktie made of?,A. plastic | B. silk,B
+scienceqa_validation_0370,images/scienceqa_validation_0370.png,Does this passage describe the weather or the climate?,A. climate | B. weather,B
+scienceqa_validation_0371,images/scienceqa_validation_0371.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. neither; the samples have the same temperature | B. sample B | C. sample A,C
+scienceqa_validation_0372,images/scienceqa_validation_0372.png,Which property matches this object?,A. yellow | B. bendable,B
+scienceqa_validation_0373,images/scienceqa_validation_0373.png,Which solution has a higher concentration of yellow particles?,A. Solution B | B. neither; their concentrations are the same | C. Solution A,B
+scienceqa_validation_0374,images/scienceqa_validation_0374.png,"Is a juice pop a solid, a liquid, or a gas?",A. a liquid | B. a solid | C. a gas,B
+scienceqa_validation_0375,images/scienceqa_validation_0375.png,Which animal's mouth is also adapted to tear through meat?,A. nutria | B. tiger,B
+scienceqa_validation_0376,images/scienceqa_validation_0376.png,"Complete the sentence.
+ is what happens when pollen lands on a female cone.",A. Pollination | B. Fertilization | C. Photosynthesis,A
+scienceqa_validation_0377,images/scienceqa_validation_0377.png,What is the capital of California?,A. Carson City | B. Honolulu | C. Los Angeles | D. Sacramento,D
+scienceqa_validation_0378,images/scienceqa_validation_0378.png,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A. to the right than to the left | B. to the left than to the right,B
+scienceqa_validation_0379,images/scienceqa_validation_0379.png,"Complete the statement.
+Ozone is ().",A. a compound | B. an elementary substance,B
+scienceqa_validation_0380,images/scienceqa_validation_0380.png,What is the capital of Arizona?,A. Provo | B. Phoenix | C. Honolulu | D. Tucson,B
+scienceqa_validation_0381,images/scienceqa_validation_0381.png,Which better describes the New England Seamount Chain ecosystem?,A. It has shallow water. It also has organisms that crawl or stick to the ground. | B. It has water at the bottom of the ocean. It also has organisms that crawl or stick to the ground.,B
+scienceqa_validation_0382,images/scienceqa_validation_0382.png,Identify the question that Judy's experiment can best answer.,A. Do the temperatures inside boxes depend on the sizes of the boxes? | B. Do the insides of white boxes get hotter than the insides of black boxes when the boxes are left in the sun?,B
+scienceqa_validation_0383,images/scienceqa_validation_0383.png,What is the capital of Arizona?,A. Tucson | B. Santa Fe | C. Phoenix | D. Carson City,C
+scienceqa_validation_0384,images/scienceqa_validation_0384.png,Identify the question that Sandra's experiment can best answer.,A. Do slugs eat more from tomato leaves or broccoli leaves? | B. Do slugs weigh more after eating tomato leaves or broccoli leaves?,A
+scienceqa_validation_0385,images/scienceqa_validation_0385.png,What is the capital of Indiana?,A. Montgomery | B. Indianapolis | C. Fort Wayne | D. Atlanta,B
+scienceqa_validation_0386,images/scienceqa_validation_0386.png,Which i in column 1?,A. the grocery store | B. the fire department | C. the school | D. the police department,A
+scienceqa_validation_0387,images/scienceqa_validation_0387.png,"In this experiment, which were part of a control group?",A. the plants watered with tap water | B. the plants watered with greywater,A
+scienceqa_validation_0388,images/scienceqa_validation_0388.png,Which country is highlighted?,A. Vanuatu | B. the Marshall Islands | C. Kiribati | D. Nauru,D
+scienceqa_validation_0389,images/scienceqa_validation_0389.png,What is the expected ratio of offspring that do not have horns to offspring that have horns? Choose the most likely ratio.,A. 0:4 | B. 3:1 | C. 4:0 | D. 1:3 | E. 2:2,C
+scienceqa_validation_0390,images/scienceqa_validation_0390.png,Which of the following statements is true?,A. Atoms can be seen with the naked eye. | B. Atoms make up every substance around you. | C. Atoms do not have mass.,B
+scienceqa_validation_0391,images/scienceqa_validation_0391.png,Which of the following fossils is younger? Select the more likely answer.,A. mammal tooth | B. ginkgo leaf,B
+scienceqa_validation_0392,images/scienceqa_validation_0392.png,"Is the air inside a soap bubble a solid, a liquid, or a gas?",A. a gas | B. a liquid | C. a solid,A
+scienceqa_validation_0393,images/scienceqa_validation_0393.png,What can a fertilized egg grow into?,A. a mature fern | B. a heart-shaped plant,A
+scienceqa_validation_0394,images/scienceqa_validation_0394.png,What can Justine and Bridgette trade to each get what they want?,A. Justine can trade her tomatoes for Bridgette's carrots. | B. Justine can trade her tomatoes for Bridgette's broccoli. | C. Bridgette can trade her almonds for Justine's tomatoes. | D. Bridgette can trade her broccoli for Justine's oranges.,B
+scienceqa_validation_0395,images/scienceqa_validation_0395.png,Which of these states is farthest south?,A. Florida | B. South Carolina | C. Maine | D. Oregon,A
+scienceqa_validation_0396,images/scienceqa_validation_0396.png,Which animal's mouth is also adapted to get insects out of burrows?,A. tamandua | B. kudu,A
+scienceqa_validation_0397,images/scienceqa_validation_0397.png,What is the direction of this push?,A. away from the basketball player's hand | B. toward the basketball player's hand,A
+scienceqa_validation_0398,images/scienceqa_validation_0398.png,Select the organism in the same genus as the silver gull.,A. Larus occidentalis | B. Chroicocephalus ridibundus | C. Caprimulgus europaeus,B
+scienceqa_validation_0399,images/scienceqa_validation_0399.png,"In this food chain, the brown trout is a consumer. Why?",A. It eats another organism. | B. It makes its own food.,A
+scienceqa_validation_0400,images/scienceqa_validation_0400.png,What is the name of the colony shown?,A. Massachusetts | B. Illinois | C. Virginia | D. North Carolina,A
+scienceqa_validation_0401,images/scienceqa_validation_0401.png,Will these magnets attract or repel each other?,A. repel | B. attract,B
+scienceqa_validation_0402,images/scienceqa_validation_0402.png,Which better describes the Serengeti National Park ecosystem?,A. It has year-round rain. It also has soil that is poor in nutrients. | B. It has a rainy season and a dry season. It also has soil that is poor in nutrients.,B
+scienceqa_validation_0403,images/scienceqa_validation_0403.png,Identify the question that Manuel's experiment can best answer.,A. Can pennies hold more drops of water mixed with dish soap or water mixed with hand soap? | B. Can pennies hold more drops of pure water or water mixed with hand soap?,B
+scienceqa_validation_0404,images/scienceqa_validation_0404.png,Which is this organism's common name?,A. comet moth | B. Argema mittrei,A
+scienceqa_validation_0405,images/scienceqa_validation_0405.png,What evidence of erosion does this picture show?,A. Parts of the road have been washed away. | B. There is a road next to the beach.,A
+scienceqa_validation_0406,images/scienceqa_validation_0406.png,Which ocean is highlighted?,A. the Pacific Ocean | B. the Southern Ocean | C. the Indian Ocean | D. the Arctic Ocean,A
+scienceqa_validation_0407,images/scienceqa_validation_0407.png,What is the capital of North Dakota?,A. Fargo | B. Madison | C. Pierre | D. Bismarck,D
+scienceqa_validation_0408,images/scienceqa_validation_0408.png,What is the capital of Nebraska?,A. Hartford | B. Omaha | C. Saint Paul | D. Lincoln,D
+scienceqa_validation_0409,images/scienceqa_validation_0409.png,Will these magnets attract or repel each other?,A. repel | B. attract,A
+scienceqa_validation_0410,images/scienceqa_validation_0410.png,What is the capital of Nevada?,A. Missoula | B. Phoenix | C. Reno | D. Carson City,D
+scienceqa_validation_0411,images/scienceqa_validation_0411.png,Which of these states is farthest west?,A. Louisiana | B. South Carolina | C. Iowa | D. Oklahoma,D
+scienceqa_validation_0412,images/scienceqa_validation_0412.png,"Which bird's beak is also adapted to crack large, hard nuts?",A. western kingbird | B. Alexandrine parakeet,B
+scienceqa_validation_0413,images/scienceqa_validation_0413.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample A | B. neither; the samples have the same temperature | C. sample B,B
+scienceqa_validation_0414,images/scienceqa_validation_0414.png,What is the capital of New Hampshire?,A. Augusta | B. Concord | C. Trenton | D. Manchester,B
+scienceqa_validation_0415,images/scienceqa_validation_0415.png,Does this passage describe the weather or the climate?,A. weather | B. climate,A
+scienceqa_validation_0416,images/scienceqa_validation_0416.png,What is the capital of Virginia?,A. Topeka | B. Arlington | C. Austin | D. Richmond,D
+scienceqa_validation_0417,images/scienceqa_validation_0417.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample A | B. sample B | C. neither; the samples have the same temperature,A
+scienceqa_validation_0418,images/scienceqa_validation_0418.png,Will these magnets attract or repel each other?,A. attract | B. repel,A
+scienceqa_validation_0419,images/scienceqa_validation_0419.png,"In this experiment, which were part of an experimental group?",A. the pennies with soapy water | B. the pennies with pure water,A
+scienceqa_validation_0420,images/scienceqa_validation_0420.png,Will these magnets attract or repel each other?,A. repel | B. attract,B
+scienceqa_validation_0421,images/scienceqa_validation_0421.png,What can Brody and Kelly trade to each get what they want?,A. Kelly can trade her broccoli for Brody's oranges. | B. Kelly can trade her almonds for Brody's tomatoes. | C. Brody can trade his tomatoes for Kelly's broccoli. | D. Brody can trade his tomatoes for Kelly's carrots.,C
+scienceqa_validation_0422,images/scienceqa_validation_0422.png,What is the name of the colony shown?,A. Georgia | B. Maryland | C. North Carolina | D. New Jersey,B
+scienceqa_validation_0423,images/scienceqa_validation_0423.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is the same in both pairs. | B. The magnitude of the magnetic force is smaller in Pair 1. | C. The magnitude of the magnetic force is smaller in Pair 2.,B
+scienceqa_validation_0424,images/scienceqa_validation_0424.png,What is the capital of Kentucky?,A. Jackson | B. Lexington | C. Frankfort | D. Louisville,C
+scienceqa_validation_0425,images/scienceqa_validation_0425.png,"Complete the sentence.
+The city of Rome was located ().",A. south of the territory ruled by the Latins | B. in the middle of the territory ruled by the Etruscans | C. right next to the territory ruled by the Greeks | D. near the territories of several different groups,D
+scienceqa_validation_0426,images/scienceqa_validation_0426.png,Which material is these crayons made of?,A. wool | B. paper,B
+scienceqa_validation_0427,images/scienceqa_validation_0427.png,Which country is highlighted?,A. Papua New Guinea | B. New Zealand | C. Australia | D. Tonga,B
+scienceqa_validation_0428,images/scienceqa_validation_0428.png,What is the capital of Delaware?,A. Dover | B. Wilmington | C. Harrisburg | D. Hartford,A
+scienceqa_validation_0429,images/scienceqa_validation_0429.png,Which better describes the Peary Land ecosystem?,"A. It has long, cold winters. It also has mostly small plants. | B. It has short, cold summers. It also has many trees and shrubs.",A
+scienceqa_validation_0430,images/scienceqa_validation_0430.png,Which property do these three objects have in common?,A. yellow | B. slippery | C. scratchy,B
+scienceqa_validation_0431,images/scienceqa_validation_0431.png,What is the capital of Minnesota?,A. Bismarck | B. Saint Paul | C. Lincoln | D. Minneapolis,B
+scienceqa_validation_0432,images/scienceqa_validation_0432.png,Select the fish below.,A. tiger salamander | B. leafy seadragon | C. Steller's sea eagle | D. red-eyed tree frog,B
+scienceqa_validation_0433,images/scienceqa_validation_0433.png,"Based on the map, which of the following areas did the Mongol Empire control?",A. Southeast Asia | B. Central Asia | C. South Asia,B
+scienceqa_validation_0434,images/scienceqa_validation_0434.png,Which rhetorical appeal is primarily used in this ad?,A. ethos (character) | B. pathos (emotion) | C. logos (reason),A
+scienceqa_validation_0435,images/scienceqa_validation_0435.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample B | B. sample A | C. neither; the samples have the same temperature,A
+scienceqa_validation_0436,images/scienceqa_validation_0436.png,Which continent is highlighted?,A. Asia | B. North America | C. Europe | D. Antarctica,C
+scienceqa_validation_0437,images/scienceqa_validation_0437.png,What is the capital of Wyoming?,A. Laramie | B. Burlington | C. Salem | D. Cheyenne,D
+scienceqa_validation_0438,images/scienceqa_validation_0438.png,Which of the following could Lena's test show?,A. whether different types of bacteria would need different nutrients to produce insulin | B. whether she added enough nutrients to help the bacteria produce 20% more insulin | C. whether producing more insulin would help the bacteria grow faster,B
+scienceqa_validation_0439,images/scienceqa_validation_0439.png,Will these magnets attract or repel each other?,A. attract | B. repel,A
+scienceqa_validation_0440,images/scienceqa_validation_0440.png,What is the capital of Delaware?,A. Dover | B. Boston | C. Montpelier | D. Augusta,A
+scienceqa_validation_0441,images/scienceqa_validation_0441.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The strength of the magnetic force is the same in both pairs. | B. The magnetic force is weaker in Pair 1. | C. The magnetic force is weaker in Pair 2.,B
+scienceqa_validation_0442,images/scienceqa_validation_0442.png,Which solution has a higher concentration of blue particles?,A. Solution A | B. neither; their concentrations are the same | C. Solution B,A
+scienceqa_validation_0443,images/scienceqa_validation_0443.png,What is the capital of Michigan?,A. Bismarck | B. Santa Fe | C. Olympia | D. Lansing,D
+scienceqa_validation_0444,images/scienceqa_validation_0444.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The magnitude of the magnetic force is greater in Pair 1. | B. The magnitude of the magnetic force is greater in Pair 2. | C. The magnitude of the magnetic force is the same in both pairs.,B
+scienceqa_validation_0445,images/scienceqa_validation_0445.png,Which of the following could Mia and Rosanne's test show?,A. if a new batch of concrete was firm enough to use | B. if the concrete from each batch took the same amount of time to dry,A
+scienceqa_validation_0446,images/scienceqa_validation_0446.png,Which country is highlighted?,A. the Marshall Islands | B. Tuvalu | C. Kiribati | D. Nauru,C
+scienceqa_validation_0447,images/scienceqa_validation_0447.png,"Complete the sentence.
+The word ""antebellum"" means ().",A. before the feast | B. after the long peace | C. after the election | D. before the war,D
+scienceqa_validation_0448,images/scienceqa_validation_0448.png,Which animal is also adapted for climbing trees?,A. red-handed tamarin | B. kiwi,A
+scienceqa_validation_0449,images/scienceqa_validation_0449.png,Which property matches this object?,A. soft | B. colorful,B
+scienceqa_validation_0450,images/scienceqa_validation_0450.png,What can Nina and Estelle trade to each get what they want?,A. Estelle can trade her broccoli for Nina's oranges. | B. Estelle can trade her almonds for Nina's tomatoes. | C. Nina can trade her tomatoes for Estelle's broccoli. | D. Nina can trade her tomatoes for Estelle's carrots.,C
+scienceqa_validation_0451,images/scienceqa_validation_0451.png,Which of the following could Mitchell's test show?,A. if the weather station would work when the temperature was 50°C | B. how well the weather station would work when it was windy,A
+scienceqa_validation_0452,images/scienceqa_validation_0452.png,What is the direction of this push?,A. toward the grandfather's hands | B. away from the grandfather's hands,B
+scienceqa_validation_0453,images/scienceqa_validation_0453.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. neither; the samples have the same temperature | B. sample B | C. sample A,B
+scienceqa_validation_0454,images/scienceqa_validation_0454.png,Which of these states is farthest south?,A. Ohio | B. Minnesota | C. Washington | D. Montana,A
+scienceqa_validation_0455,images/scienceqa_validation_0455.png,"In this experiment, which were part of an experimental group?",A. the loaves of bread in bins covered with dark paper | B. the loaves of bread in bins with no covering,A
+scienceqa_validation_0456,images/scienceqa_validation_0456.png,What is the capital of Florida?,A. Tallahassee | B. Baton Rouge | C. Raleigh | D. Little Rock,A
+scienceqa_validation_0457,images/scienceqa_validation_0457.png,Which term matches the picture?,A. tendons | B. ligaments,B
+scienceqa_validation_0458,images/scienceqa_validation_0458.png,Identify the question that Terrence's experiment can best answer.,A. Does temperature affect how much bacteria can grow in liquid? | B. Do more bacteria grow in liquid with cinnamon than in liquid without cinnamon?,B
+scienceqa_validation_0459,images/scienceqa_validation_0459.png,Which statement describes the Peary Land ecosystem?,A. It has warm summers and cool winters. | B. It has soil that is frozen year-round.,B
+scienceqa_validation_0460,images/scienceqa_validation_0460.png,Which country is highlighted?,A. Grenada | B. Saint Kitts and Nevis | C. Saint Lucia | D. Barbados,D
+scienceqa_validation_0461,images/scienceqa_validation_0461.png,Which property do these four objects have in common?,A. rough | B. sour | C. soft,B
+scienceqa_validation_0462,images/scienceqa_validation_0462.png,Think about the magnetic force between the magnets in each pair. Which of the following statements is true?,A. The strength of the magnetic force is the same in both pairs. | B. The magnetic force is stronger in Pair 2. | C. The magnetic force is stronger in Pair 1.,B
+scienceqa_validation_0463,images/scienceqa_validation_0463.png,What is the capital of Ohio?,A. Cleveland | B. Columbus | C. Cincinnati | D. Saint Louis,B
+scienceqa_validation_0464,images/scienceqa_validation_0464.png,Which fish's mouth is also adapted for tearing through meat?,A. magnificent rabbitfish | B. barracuda,B
+scienceqa_validation_0465,images/scienceqa_validation_0465.png,Is rain a solid or a liquid?,A. a solid | B. a liquid,B
+scienceqa_validation_0466,images/scienceqa_validation_0466.png,What is the capital of Connecticut?,A. Hartford | B. Bridgeport | C. Albany | D. Salt Lake City,A
+scienceqa_validation_0467,images/scienceqa_validation_0467.png,Which animal is also adapted to be camouflaged among green leaves?,A. spiny orb-weaver | B. green mantis,B
+scienceqa_validation_0468,images/scienceqa_validation_0468.png,Which i in column 3?,A. the library | B. the park | C. the restaurant | D. the police department,B
+scienceqa_validation_0469,images/scienceqa_validation_0469.png,Will these magnets attract or repel each other?,A. attract | B. repel,A
+scienceqa_validation_0470,images/scienceqa_validation_0470.png,Which continent is highlighted?,A. Europe | B. Antarctica | C. Australia | D. North America,C
+scienceqa_validation_0471,images/scienceqa_validation_0471.png,Which country is highlighted?,A. Antigua and Barbuda | B. Saint Kitts and Nevis | C. Saint Vincent and the Grenadines | D. Saint Lucia,B
+scienceqa_validation_0472,images/scienceqa_validation_0472.png,"Complete the statement.
+Hydrogen sulfide is ().",A. an elementary substance | B. a compound,B
+scienceqa_validation_0473,images/scienceqa_validation_0473.png,Which part of the blueberry bush do we usually eat?,A. the flowers | B. the fruit | C. the leaves,B
+scienceqa_validation_0474,images/scienceqa_validation_0474.png,Select the bird below.,A. poison dart frog | B. peregrine falcon,B
+scienceqa_validation_0475,images/scienceqa_validation_0475.png,"Complete the sentence.
+Pollen helps a plant ().",A. make flowers | B. make seeds | C. grow roots,B
+scienceqa_validation_0476,images/scienceqa_validation_0476.png,What is the name of the colony shown?,A. Connecticut | B. South Carolina | C. New York | D. New Jersey,D
+scienceqa_validation_0477,images/scienceqa_validation_0477.png,What is the capital of Ohio?,A. Columbus | B. Pierre | C. Montpelier | D. Cincinnati,A
+scienceqa_validation_0478,images/scienceqa_validation_0478.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample B | B. sample A | C. neither; the samples have the same temperature,A
+scienceqa_validation_0479,images/scienceqa_validation_0479.png,What is the capital of Arkansas?,A. Baton Rouge | B. Fayetteville | C. Manchester | D. Little Rock,D
+scienceqa_validation_0480,images/scienceqa_validation_0480.png,Which of the following fossils is younger? Select the more likely answer.,A. wood | B. mammal tooth,A
+scienceqa_validation_0481,images/scienceqa_validation_0481.png,Select the organism in the same genus as the agile wallaby.,A. Lacerta agilis | B. Macropus giganteus | C. Trametes versicolor,B
+scienceqa_validation_0482,images/scienceqa_validation_0482.png,Select the statement that is supported by the data.,A. Global energy use increased most years between 1965 and 2015. | B. Humans used about the same amount of energy each year between 1965 and 2015.,A
+scienceqa_validation_0483,images/scienceqa_validation_0483.png,Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?,A. sample A | B. sample B | C. neither; the samples have the same temperature,B
+scienceqa_validation_0484,images/scienceqa_validation_0484.png,Does this passage describe the weather or the climate?,A. climate | B. weather,B
+scienceqa_validation_0485,images/scienceqa_validation_0485.png,Will these magnets attract or repel each other?,A. attract | B. repel,A
+scienceqa_validation_0486,images/scienceqa_validation_0486.png,What is the capital of Kansas?,A. Topeka | B. Kansas City | C. Wichita | D. Huntington,A
+scienceqa_validation_0487,images/scienceqa_validation_0487.png,Will these magnets attract or repel each other?,A. repel | B. attract,A
+scienceqa_validation_0488,images/scienceqa_validation_0488.png,Which property do these three objects have in common?,A. flexible | B. colorful | C. salty,B
+scienceqa_validation_0489,images/scienceqa_validation_0489.png,What is the name of the colony shown?,A. Delaware | B. Pennsylvania | C. Indiana | D. South Carolina,B
+scienceqa_validation_0490,images/scienceqa_validation_0490.png,Which of these states is farthest south?,A. Washington | B. Montana | C. Nevada | D. Maine,C
+scienceqa_validation_0491,images/scienceqa_validation_0491.png,What is the name of the colony shown?,A. Delaware | B. New York | C. Vermont | D. Tennessee,B
+scienceqa_validation_0492,images/scienceqa_validation_0492.png,Which of these colonies was Southern Colonies?,A. New York | B. North Carolina,B
+scienceqa_validation_0493,images/scienceqa_validation_0493.png,What is the capital of Washington?,A. Salem | B. Dover | C. Cheyenne | D. Olympia,D
+scienceqa_validation_0494,images/scienceqa_validation_0494.png,Which country is highlighted?,A. Vanuatu | B. Solomon Islands | C. Fiji | D. Nauru,A
+scienceqa_validation_0495,images/scienceqa_validation_0495.png,What can Lamar and Colette trade to each get what they want?,A. Colette can trade her broccoli for Lamar's oranges. | B. Lamar can trade his tomatoes for Colette's sandwich. | C. Colette can trade her almonds for Lamar's tomatoes. | D. Lamar can trade his tomatoes for Colette's broccoli.,D
+scienceqa_validation_0496,images/scienceqa_validation_0496.png,Which rhetorical appeal is primarily used in this ad?,A. ethos (character) | B. logos (reason) | C. pathos (emotion),A
+scienceqa_validation_0497,images/scienceqa_validation_0497.png,"During this time, thermal energy was transferred from () to ().",A. the surroundings . . . each pizza | B. each pizza . . . the surroundings,B
+scienceqa_validation_0498,images/scienceqa_validation_0498.png,What can Cora and Bridgette trade to each get what they want?,A. Cora can trade her tomatoes for Bridgette's carrots. | B. Cora can trade her tomatoes for Bridgette's broccoli. | C. Bridgette can trade her broccoli for Cora's oranges. | D. Bridgette can trade her almonds for Cora's tomatoes.,B
+scienceqa_validation_0499,images/scienceqa_validation_0499.png,Is Megaptera novaeangliae made up of one cell?,A. no | B. yes,A

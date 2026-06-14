@@ -1,0 +1,13 @@
+Look at the image and answer the multiple-choice question.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+Before finalizing, verify your choice against the image and compare it with the other options.
+Check for one possible mistake, then decide.
+
+End with exactly one final answer line in this format:
+Final answer: [A/B/C/D]

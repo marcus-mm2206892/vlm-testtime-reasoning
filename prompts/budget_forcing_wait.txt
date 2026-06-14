@@ -1,0 +1,16 @@
+Look at the image and answer the multiple-choice question.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+Think through the relevant visual evidence and compare the answer choices.
+Do not give the final answer until you have checked the image carefully.
+
+Use this format:
+Reasoning:
+[brief reasoning here]
+
+Final answer: [A/B/C/D]

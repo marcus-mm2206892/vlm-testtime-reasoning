@@ -1,0 +1,15 @@
+Look at the image and decide the final answer.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+The full-image answer was: {full_answer}
+The zoomed-region answer was: {zoom_answer}
+The inspected region was: {selected_region}
+
+Choose the answer that is best supported by the image.
+End with exactly one line:
+Final answer: [A/B/C/D]

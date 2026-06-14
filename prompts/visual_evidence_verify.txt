@@ -1,0 +1,20 @@
+Look at the image, question, answer choices, draft answer, and visual clue.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+Draft answer:
+{draft_answer}
+
+Visual clue to check:
+{visual_clue}
+
+Check whether the draft answer is supported by the image.
+If it is supported, keep it.
+If it is contradicted or unsupported, revise it.
+
+End with exactly one line:
+Final answer: [A/B/C/D]

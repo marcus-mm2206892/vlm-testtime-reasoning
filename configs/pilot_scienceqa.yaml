@@ -1,0 +1,41 @@
+# Pilot experiment config — 500-question ScienceQA-IMG validation sample.
+# TODO: Replace data_path with full ScienceQA split when benchmark integration is ready.
+# TODO: Add MathVista, MMMU, and MMBench configs in separate YAML files.
+
+benchmark: "pilot_scienceqa"
+data_path: "data/sample/scienceqa_sample.csv"
+image_root: "data/sample"
+prompts_dir: "prompts"
+
+# Self-consistency: number of reasoning runs per question (pilot uses 3; set to 5 for larger runs)
+self_consistency_n: 3
+
+# Adapted s1-style budget forcing for VLMs (budget_forcing_wait method)
+budget_forcing:
+  wait_count: 1
+  chunk_new_tokens: 64
+  final_new_tokens: 8
+  max_total_new_tokens: 256
+  stop_phrase: "Final answer:"
+  wait_string: "Wait"
+  temperature: 0.0
+
+# VLM-specific test-time methods (training-free visual inference)
+tta_image_aug_vote:
+  variants: ["original", "center_crop", "zoom_80", "top_left", "top_right", "bottom_left", "bottom_right"]
+  max_variants: 5
+  prompt_type: "normal"
+  aggregation: "majority_vote"
+  temperature: 0.0
+
+question_guided_zoom:
+  region_selection_temperature: 0.0
+  answer_temperature: 0.0
+  use_arbitration_if_disagree: true
+  fallback_region: "center"
+
+visual_evidence_verify:
+  draft_temperature: 0.0
+  clue_temperature: 0.0
+  verify_temperature: 0.0
+  allow_answer_change: true

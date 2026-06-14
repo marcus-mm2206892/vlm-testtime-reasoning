@@ -1,0 +1,6 @@
+model_name: "Qwen/Qwen2-VL-7B-Instruct"
+model_id: "qwen2vl_7b"
+device: "mps"  # Apple GPU on Mac (eager attention); use auto/cuda on Linux/NVIDIA
+torch_dtype: "bfloat16"  # fp32 7B (~28 GB) OOMs on MPS; half precision (~14 GB) fits with headroom
+max_new_tokens: 128  # MCQ answers are short; lower KV-cache footprint during generation
+max_pixels: 401408  # 512 * 28 * 28 — reduces vision tokens vs default 1280 * 28 * 28

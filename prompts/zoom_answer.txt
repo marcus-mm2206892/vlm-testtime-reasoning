@@ -1,0 +1,10 @@
+Look at the image region and answer the multiple-choice question.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+Use the visible evidence in this image region. End with exactly one final answer line:
+Final answer: [A/B/C/D]

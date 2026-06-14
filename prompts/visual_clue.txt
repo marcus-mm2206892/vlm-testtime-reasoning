@@ -1,0 +1,11 @@
+Question:
+{question}
+
+Choices:
+{choices}
+
+Draft answer:
+{draft_answer}
+
+What visual evidence in the image would support this draft answer?
+Give a short visual clue in one sentence.

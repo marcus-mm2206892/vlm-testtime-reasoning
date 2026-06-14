@@ -1,0 +1,12 @@
+Look at the image and answer the multiple-choice question.
+
+Question:
+{question}
+
+Choices:
+{choices}
+
+First, briefly identify the relevant visual evidence from the image.
+Then compare the answer choices.
+End with exactly one final answer line in this format:
+Final answer: [A/B/C/D]
